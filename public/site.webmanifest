@@ -1,0 +1,22 @@
+{
+  "name": "CasaInterio | Architects & Interior Design",
+  "short_name": "CasaInterio",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#251408",
+  "theme_color": "#c8c8ba",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

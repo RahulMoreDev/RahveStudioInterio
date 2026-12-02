@@ -11,9 +11,9 @@ export const projects = [
     designStyle: "INTERIOR DESIGN",
     subtitle: "A Harmonious Blend of Modern Aesthetics and Functional Minimalism",
     heroImage: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1800&q=85",
-    watermark: "RAHVÉ Studio",
+    watermark: "CasaInterio ARCHITECTS",
     overview: [
-      "This 2bhk Powai Residence strikes the balance between Modern & Minimalism, incorporating 945 sqft carpet area designed by RAHVÉ Studio, as per the client's requisites which mentioned aesthetic use of each corner of the house.",
+      "This 2bhk Powai Residence strikes the balance between Modern & Minimalism, incorporating 945 sqft carpet area designed by CasaInterio Architects, as per the client's requisites which mentioned aesthetic use of each corner of the house.",
       "Starting with the Living Room which is the amalgam of design elements and its balance with the theme which begins with the soothing Bespoke Storage at the Entrance Foyer & warm pendant light."
     ],
     sections: [
@@ -97,7 +97,7 @@ export const projects = [
     designStyle: "CONTEMPORARY LUXURY",
     subtitle: "Panoramic Arabian Sea Views Framing Warm Scandinavian Minimalist Living",
     heroImage: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1800&q=85",
-    watermark: "RAHVÉ Studio",
+    watermark: "CasaInterio ARCHITECTS",
     overview: [
       "A coastal luxury penthouse designed with panoramic glass facade framing the Arabian Sea, featuring bespoke travertine marble, fluted walnut paneling, and curated minimalist Italian furniture.",
       "The layout establishes an open-plan social living and dining experience, connected seamlessly with double-height oceanfront balcony decking."
@@ -131,7 +131,7 @@ export const projects = [
     designStyle: "NEO-CLASSICAL CONTEMPORARY",
     subtitle: "Understated Grandeur with Classical Moldings and Warm Ambient Illumination",
     heroImage: "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=1800&q=85",
-    watermark: "RAHVÉ Studio",
+    watermark: "CasaInterio ARCHITECTS",
     overview: [
       "Located in the upscale enclave of Hiranandani Estate Thane, this home merges classical architectural millwork with light-filled contemporary aesthetics.",
       "Every room is detailed with custom boiserie wall paneling, champagne gold trims, and bespoke concealed storage."
@@ -158,7 +158,7 @@ export const projects = [
     designStyle: "JAPANDI MINIMALISM",
     subtitle: "Organic Textures, Wabi-Sabi Finishes, and Calming Natural Light",
     heroImage: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1800&q=85",
-    watermark: "RAHVÉ Studio",
+    watermark: "CasaInterio ARCHITECTS",
     overview: [
       "Crafted for a young family seeking tranquility amidst Mumbai's vibrant energy, the Worli residence utilizes microcement textures, natural ash wood, and sliding shoji-inspired fluted panels."
     ],
@@ -175,21 +175,21 @@ export const projects = [
 ];
 
 export const studioInfo = {
-  name: "RAHVÉ Studio",
-  legalName: "RAHVÉ Studio Architects & Interior Designers",
-  referralName: "RAHVÉ Studio",
+  name: "CasaInterio",
+  legalName: "CasaInterio Architects & Interior Designers",
+  referralName: "CasaInterio",
   tagline: "ARCHITECTS & INTERIOR DESIGNERS",
-  address: "Hinjewadi, Pune",
-  phone: "+91 93071 35486",
-  phoneRaw: "+919307135486",
-  email: "rmore8695@gmail.com",
-  secondaryEmail: "rmore8695@gmail.com",
+  address: "4th Floor, WeWork, Zenia Building, Hiranandani Park, Thane West, Mumbai, Maharashtra 400607",
+  phone: "+91 96373 41370",
+  phoneRaw: "+919637341370",
+  email: "irdesignstudio20@gmail.com",
+  secondaryEmail: "contact@casainterio.in",
   workingHours: "Monday – Saturday: 10:00 AM – 7:30 PM",
   socials: {
     pinterest: "https://pinterest.com",
-    facebook: "https://www.facebook.com/rahulm__077/",
-    instagram: "https://www.instagram.com/rahulm__077/",
+    facebook: "https://facebook.com",
+    instagram: "https://instagram.com",
     linkedin: "https://linkedin.com",
-    whatsapp: "https://wa.me/919307135486?text=Hello%20RAHV%C3%89%20Studio,%20I%20would%20like%20to%20enquire%20about%20interior%20design%20services"
+    whatsapp: "https://wa.me/919637341370?text=Hello%20CasaInterio,%20I%20would%20like%20to%20enquire%20about%20interior%20design%20services"
   }
 };
