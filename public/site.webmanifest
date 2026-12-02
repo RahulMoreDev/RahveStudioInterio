@@ -1,9 +1,9 @@
 {
-  "name": "CasaInterio | Architects & Interior Design",
-  "short_name": "CasaInterio",
+  "name": "RAHVÉ Studio | Architects & Interior Design",
+  "short_name": "RAHVÉ Studio",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#251408",
+  "background_color": "#c8c8ba",
   "theme_color": "#c8c8ba",
   "icons": [
     {

@@ -13,8 +13,8 @@ export default function Navbar() {
   },[])
   useEffect(()=>{document.body.style.overflow=open?'hidden':'';return()=>{document.body.style.overflow=''}},[open])
   return <header className={`site-header${scrolled?' is-scrolled':''}`}>
-    <a className="brand" href="#top" aria-label="CasaInterio home">
-      <span>CasaInterio</span><small>ARCHITECTS</small>
+    <a className="brand" href="#top" aria-label="RAHVÉ Studio home">
+      <img src="/images/rahve-logo.png" alt="RAHVÉ Studio logo" /><span>RAHVÉ</span><small>STUDIO</small>
     </a>
     <nav className="desktop-nav" aria-label="Primary navigation">{links.map(([label,href])=><a key={label} href={href}>{label}</a>)}</nav>
     <button className="menu-button" type="button" aria-label="Toggle navigation" aria-expanded={open} onClick={()=>setOpen(!open)}>
