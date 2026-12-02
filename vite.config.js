@@ -16,7 +16,6 @@ export default defineConfig({
         aboutUs: 'about-us.html',
         newsEvents: 'news-events.html',
         contactUs: 'contact-us.html',
-        powaiProject: 'powai-project.html',
       },
     },
   },

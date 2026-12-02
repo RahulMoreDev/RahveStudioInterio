@@ -4,14 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#c8c8ba">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-title" content="RAHVÉ Studio">
-  <link rel="icon" type="image/x-icon" href="/favicon.ico">
-  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="manifest" href="/site.webmanifest">
+  <link rel="icon" type="image/png" href="/images/rahve-logo.png">
   <title>RAHVÉ Studio | Architects &amp; Interior Design</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -71,16 +64,8 @@
     .nav-dropdown-menu a{display:block;padding:9px 18px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);white-space:nowrap}
     .nav-dropdown-menu a:hover{background:var(--cream);color:var(--red)}
 
-        /* Mobile drawer toggle (shown <= 680px) */
-    .menu-button{display:none;width:44px;height:44px;padding:0;border:0;background:transparent;cursor:pointer;place-items:center;position:relative;flex-shrink:0}
-    .menu-button i{position:absolute;width:22px;height:1.5px;background:var(--ink,#171816);transition:transform .25s ease,opacity .2s ease}
-    .menu-button i:nth-child(1){transform:translateY(-6px)}
-    .menu-button i:nth-child(2){transform:translateY(0)}
-    .menu-button i:nth-child(3){transform:translateY(6px)}
-    .menu-button.open i:nth-child(1){transform:rotate(45deg)}
-    .menu-button.open i:nth-child(2){opacity:0}
-    .menu-button.open i:nth-child(3){transform:rotate(-45deg)}
-    .menu-panel{display:none}
+    /* Legacy mobile drawer hidden so mobile matches horizontal navbar */
+    .menu-button,.menu-panel{display:none!important}
 
     /* ── Hero (full width, compact height) ────────────────── */
     .hero{position:relative;padding-top:78px;background:var(--sage)}
@@ -258,8 +243,8 @@
     @media(min-width:601px) and (max-width:1023px){
       .hero-image{height:clamp(320px,48vh,430px)}
       .full-pair img{height:clamp(240px,36vw,370px)}
-      .footer{padding:84px clamp(110px,13vw,150px) 34px;min-height:460px}
-      .lamp{width:76px;max-height:135px}
+      .footer{padding:84px clamp(56px,8vw,96px) 34px;min-height:480px}
+      .lamp{width:84px;max-height:150px}
     }
     @media(max-width:980px){
       .services-grid{grid-template-columns:repeat(2,1fr)}
@@ -285,22 +270,32 @@
       .footer-nav{justify-items:center}
     }
     @media(max-width:680px){
-      .header,.header.scrolled{height:60px!important;min-height:60px!important;width:100%;inset:0 0 auto;flex-direction:row!important;align-items:center!important;justify-content:space-between!important;gap:12px!important;padding:0 16px!important}
-      .brand{gap:9px!important}
-      .brand-logo{height:32px!important;border-radius:5px!important}
-      .brand-sig{font-size:19px!important;line-height:.95!important;letter-spacing:.1em!important}
-      .brand-sub{font-size:6.5px!important;letter-spacing:.3em!important;margin-top:2px!important}
-      .desktop-nav{display:none!important}
-      .menu-button{display:grid!important}
-      .menu-panel{display:flex!important;position:fixed!important;z-index:99!important;top:60px!important;left:0!important;right:0!important;width:100%!important;max-width:none!important;max-height:calc(100vh - 60px)!important;overflow-y:auto!important;flex-direction:column!important;align-items:stretch!important;gap:2px!important;padding:12px 20px 22px!important;background:#fff!important;box-shadow:0 14px 32px rgba(23,24,22,.14)!important;opacity:0!important;visibility:hidden!important;pointer-events:none!important;transform:translateY(-10px)!important;transition:opacity .25s ease,transform .25s ease,visibility .25s ease!important}
-      .menu-panel.open{opacity:1!important;visibility:visible!important;pointer-events:auto!important;transform:translateY(0)!important}
-      .menu-panel>a,.menu-panel .projects-toggle{display:flex!important;align-items:center!important;justify-content:space-between!important;width:100%!important;min-height:44px!important;padding:10px 4px!important;border:0!important;border-bottom:1px solid #ecebe5!important;background:transparent!important;color:var(--ink,#171816)!important;font-family:'DM Sans',sans-serif!important;font-size:12px!important;font-weight:500!important;letter-spacing:.16em!important;text-transform:uppercase!important;text-align:left!important;text-decoration:none!important;cursor:pointer!important}
-      .menu-panel .menu-home{background:transparent!important;color:var(--ink,#171816)!important;text-align:left!important}
-      .menu-projects{display:none!important;flex-direction:column!important;padding:4px 0 8px 14px!important;max-height:none!important;border-bottom:1px solid #ecebe5!important}
-      .menu-projects.open{display:flex!important}
-      .menu-projects a{display:flex!important;align-items:center!important;min-height:40px!important;padding:6px 4px!important;font-family:'DM Sans',sans-serif!important;font-size:11px!important;letter-spacing:.14em!important;text-transform:uppercase!important;color:#5c5d56!important;text-decoration:none!important}
-      .about-hero,.banner,.contact-banner,.news-page{margin-top:60px!important}
-      .hero{padding-top:60px!important}
+      .header,.header.scrolled{height:auto;min-height:54px;flex-direction:row;align-items:center;justify-content:flex-start;gap:10px;padding:7px 10px}
+      .brand{gap:7px}
+      .brand-logo{height:26px;border-radius:4px}
+      .brand-sig{font-size:15px;line-height:.95;letter-spacing:.09em}
+      .brand-sub{font-size:5.5px;letter-spacing:.24em;margin-top:2px}
+      .desktop-nav{flex:1;min-width:0;justify-content:center;flex-wrap:nowrap;gap:8px}
+      .desktop-nav>a,.nav-dropdown-btn{font-size:8.2px;letter-spacing:.04em;padding:4px 0}
+      .nav-dropdown-btn::after{font-size:7.5px}
+      .nav-dropdown-menu{left:auto;right:0;transform:translateY(8px);min-width:185px}
+      .nav-dropdown.open .nav-dropdown-menu{transform:translateY(0)}
+      .nav-dropdown-menu a{padding:11px 16px}
+      .hero{padding-top:54px}
+    }
+    @media(max-width:480px){
+      .header,.header.scrolled{padding:7px 8px;gap:8px;min-height:50px}
+      .brand-logo{height:22px}
+      .brand-sig{font-size:13px}
+      .brand-sub{font-size:5px;letter-spacing:.2em}
+      .desktop-nav{justify-content:center;gap:7px}
+      .desktop-nav>a,.nav-dropdown-btn{font-size:7.4px;letter-spacing:.02em}
+      .nav-dropdown-btn::after{font-size:7px}
+      .hero{padding-top:50px}
+    }
+    @media(max-width:350px){
+      .desktop-nav{justify-content:center;gap:4px}
+      .desktop-nav>a,.nav-dropdown-btn{font-size:6.6px;letter-spacing:0}
     }
     @media(max-width:600px){
       .hero-image{height:clamp(220px,35vh,290px)}
@@ -325,7 +320,7 @@
       .enquiry-note{padding:16px 18px;font-size:16px}
       .instagram-grid{grid-template-columns:repeat(2,1fr);gap:8px}
       .hero-socials{display:none}
-      .footer{padding:116px 20px 34px;min-height:520px;text-align:center}
+      .footer{padding:120px 18px 34px;min-height:580px;text-align:center}
       .footer-grid{gap:28px}
       .footer-brand{justify-content:center;padding:0 24px}
       .footer-logo{height:46px}
@@ -336,7 +331,7 @@
       .footer-nav{gap:13px;justify-items:center}
       .footer-nav a{font-size:11px;letter-spacing:.12em}
       .footer-credit{margin-top:28px;padding-top:16px;font-size:10.5px}
-      .lamp{width:54px;max-height:96px;opacity:.92}
+      .lamp{width:68px;max-height:125px}
       .floating{width:36px;height:36px;right:10px;bottom:10px}
     }
     @media(prefers-reduced-motion:reduce){
@@ -759,36 +754,6 @@
 
 <script>
   const header = document.querySelector('.header');
-
-  const menuBtn = document.querySelector('.menu-button');
-  const menuPanel = document.querySelector('.menu-panel');
-  const projToggle = document.querySelector('.projects-toggle');
-  const projMenu = document.querySelector('.menu-projects');
-  if (menuBtn && menuPanel) {
-    const closeMenu = () => {
-      menuPanel.classList.remove('open');
-      menuBtn.classList.remove('open');
-      menuBtn.setAttribute('aria-expanded', 'false');
-    };
-    menuBtn.addEventListener('click', e => {
-      e.stopPropagation();
-      const open = menuPanel.classList.toggle('open');
-      menuBtn.classList.toggle('open', open);
-      menuBtn.setAttribute('aria-expanded', String(open));
-    });
-    if (projToggle && projMenu) {
-      projToggle.addEventListener('click', e => {
-        e.stopPropagation();
-        const open = projMenu.classList.toggle('open');
-        projToggle.setAttribute('aria-expanded', String(open));
-      });
-    }
-    document.addEventListener('click', e => {
-      if (menuPanel.classList.contains('open') && !menuPanel.contains(e.target) && !menuBtn.contains(e.target)) closeMenu();
-    });
-    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
-    menuPanel.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
-  }
   addEventListener('scroll', () => header.classList.toggle('scrolled', scrollY > 24), {passive:true});
 
   document.querySelectorAll('.nav-dropdown').forEach(dd => {
